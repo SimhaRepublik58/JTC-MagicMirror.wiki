@@ -6,7 +6,7 @@ curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 ```python
 sudo apt-get install -y nodejs
 ```
-> To check _Node.js_ version:
+> Check _Node.js_ version:
 ```python
 node -v
 ```
