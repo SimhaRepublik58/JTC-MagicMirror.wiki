@@ -1,4 +1,4 @@
-# Magic Mirror
+# MAGIC MIRROR
 
 An open source modular smart mirror platform.
 
