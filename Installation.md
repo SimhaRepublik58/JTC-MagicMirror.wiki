@@ -1,23 +1,3 @@
-> Update system package list:
-```python
-sudo apt-get update
-```
-> Upgrade all installed packages to the latest versions:
-```python
-sudo apt-get dist-upgrade
-```
-> Download the latest **Node.js**:
-```python
-curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
-```
-> Install **Node.js**:
-```python
-sudo apt-get install -y nodejs
-```
-> To check the Node.js:
-```python
-node -v
-```
 > Install Magic Mirror (clone the repo):
 ```python
 git clone https://github.com/MichMich/MagicMirror
