@@ -2,7 +2,9 @@
 
 An open source modular smart mirror platform.
 
-### LINKS
+***
+
+## LINKS
 Main: https://magicmirror.builders
 
 Documentation: https://docs.magicmirror.builders
