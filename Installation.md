@@ -29,7 +29,9 @@ sudo apt-get update
 sudo apt-get dist-upgrade
 ```
 > [!NOTE]
-To check npm version:
+> To check npm version, use any 1 of these:
 ```python
-npm -v or npm –version or npm --version
+npm -v
+npm –version
+npm --version
 ```
