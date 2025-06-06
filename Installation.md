@@ -18,6 +18,20 @@ cp config/config.js.sample config/config.js
 ```python
 npm run start
 ```
+***
+Magic Mirror has 11 regions:
+* top_bar: _full width top area_
+* bottom_bar: _full width bottom area_
+* top_left: _under the top_bar_
+* top_center
+* top_right
+* bottom_left: _above the bottom_bar_
+* bottom_center
+* bottom_right
+* upper_third: _area in the middle_
+* middle_center
+* lower_third
+***
 > [!NOTE]
 > To update Raspberry Pi firmware:
 ```python
