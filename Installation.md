@@ -19,6 +19,11 @@ cp config/config.js.sample config/config.js
 npm run start
 ```
 > [!NOTE]
+> To update Raspberry Pi firmware:
+```python
+sudo rpi-update
+```
+> [!NOTE]
 > To update system package list:
 ```python
 sudo apt-get update
