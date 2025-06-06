@@ -123,3 +123,5 @@ npm install
 ```python
 git clone https://github.com/mykle1/MMM-EyeCandy.git
 ```
+***
+_Thanks to the actual coders out there..._ :pray:
