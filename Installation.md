@@ -18,7 +18,18 @@ cp config/config.js.sample config/config.js
 ```python
 npm run start
 ```
-> To check npm version:
+> [!NOTE]
+> To update system package list:
+```python
+sudo apt-get update
+```
+> [!NOTE]
+> To upgrade all installed packages to the latest versions:
+```python
+sudo apt-get dist-upgrade
+```
+> [!NOTE]
+To check npm version:
 ```python
 npm -v or npm –version or npm --version
 ```
